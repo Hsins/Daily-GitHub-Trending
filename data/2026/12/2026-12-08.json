@@ -1,0 +1,114 @@
+[
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "star": "1"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "star": "2"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "star": "573"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "star": "1"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "star": "582"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "star": "523"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "language": "Rust",
+    "star": "1"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "star": "483"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "star": "305"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "language": "none",
+    "star": "1"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "language": "Rust",
+    "star": "270"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+    "language": "JavaScript",
+    "star": "124"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "star": "432"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "language": "Go",
+    "star": "219"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "language": "JavaScript",
+    "star": "712"
+  },
+  {
+    "title": "",
+    "url": "https://github.comundefined",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "star": "684"
+  }
+]
